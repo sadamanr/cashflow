@@ -1,0 +1,8 @@
+{
+  "name": "BukuKas",
+  "description": "Aplikasi beranda pencatatan transaksi harian yang simpel dengan fitur scan struk foto dan teks berbasis AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
